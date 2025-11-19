@@ -1,0 +1,54 @@
+[1.665s] Invoking command in '/home/pemra/dark_iat/src/webots_ros2_tesla': PYTHONPATH=/home/pemra/dark_iat/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_iat/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_iat/build/webots_ros2_tesla/build install --record /home/pemra/dark_iat/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data
+[1.956s] /home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.956s]   warnings.warn(msg)
+[2.029s] /home/pemra/.local/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[2.029s] !!
+[2.030s] 
+[2.030s]         ********************************************************************************
+[2.030s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[2.030s] 
+[2.030s]         License :: OSI Approved :: Apache Software License
+[2.030s] 
+[2.030s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[2.030s]         ********************************************************************************
+[2.030s] 
+[2.031s] !!
+[2.031s]   self._finalize_license_expression()
+[2.175s] running egg_info
+[2.211s] writing ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/PKG-INFO
+[2.212s] writing dependency_links to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/dependency_links.txt
+[2.212s] writing entry points to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/entry_points.txt
+[2.212s] writing requirements to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/requires.txt
+[2.212s] writing top-level names to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/top_level.txt
+[2.286s] reading manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.287s] Traceback (most recent call last):
+[2.288s]   File "/home/pemra/dark_iat/src/webots_ros2_tesla/setup.py", line 20, in <module>
+[2.288s]     setup(
+[2.288s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/__init__.py", line 115, in setup
+[2.288s]     return distutils.core.setup(**attrs)
+[2.288s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 186, in setup
+[2.288s]     return run_commands(dist)
+[2.289s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 202, in run_commands
+[2.289s]     dist.run_commands()
+[2.289s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1002, in run_commands
+[2.289s]     self.run_command(cmd)
+[2.289s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/dist.py", line 1102, in run_command
+[2.289s]     super().run_command(command)
+[2.290s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1021, in run_command
+[2.290s]     cmd_obj.run()
+[2.290s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 312, in run
+[2.290s]     self.find_sources()
+[2.290s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 320, in find_sources
+[2.290s]     mm.run()
+[2.291s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 548, in run
+[2.291s]     self.prune_file_list()
+[2.291s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/sdist.py", line 162, in prune_file_list
+[2.291s]     super().prune_file_list()
+[2.291s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/command/sdist.py", line 386, in prune_file_list
+[2.291s]     base_dir = self.distribution.get_fullname()
+[2.291s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 275, in get_fullname
+[2.291s]     return _distribution_fullname(self.get_name(), self.get_version())
+[2.292s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 293, in _distribution_fullname
+[2.292s]     canonicalize_version(version, strip_trailing_zero=False),
+[2.292s] TypeError: canonicalize_version() got an unexpected keyword argument 'strip_trailing_zero'
+[2.322s] Invoked command in '/home/pemra/dark_iat/src/webots_ros2_tesla' returned '1': PYTHONPATH=/home/pemra/dark_iat/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_iat/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_iat/build/webots_ros2_tesla/build install --record /home/pemra/dark_iat/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data

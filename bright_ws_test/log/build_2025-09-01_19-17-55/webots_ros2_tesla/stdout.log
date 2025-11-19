@@ -1,0 +1,47 @@
+running egg_info
+creating ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info
+writing ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/PKG-INFO
+writing dependency_links to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/dependency_links.txt
+writing entry points to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/entry_points.txt
+writing requirements to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/requires.txt
+writing top-level names to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/top_level.txt
+writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+reading manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build
+creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib
+creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+copying webots_ros2_tesla/tesla_driver.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+copying webots_ros2_tesla/__init__.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+copying webots_ros2_tesla/lane_follower.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+running install
+running install_lib
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/tesla_driver.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/__init__.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/lane_follower.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/tesla_driver.py to tesla_driver.cpython-310.pyc
+byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/lane_follower.py to lane_follower.cpython-310.pyc
+running install_data
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+copying resource/webots_ros2_tesla -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+copying launch/robot_launch.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+copying worlds/tesla_world.wbt -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+copying worlds/.tesla_world.wbproj -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+copying resource/tesla_webots.urdf -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+copying package.xml -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla
+creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+copying config/car_ai.rviz -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+running install_egg_info
+Copying ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info to /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla-2023.1.0-py3.10.egg-info
+running install_scripts
+Installing lane_follower script to /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/webots_ros2_tesla
+writing list of installed files to '/home/pemra/ros2_ws/build/webots_ros2_tesla/install.log'

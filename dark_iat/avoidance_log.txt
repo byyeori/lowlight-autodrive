@@ -1,0 +1,5 @@
+2025-11-17 21:57:42 - Obstacle avoidance triggered. Distance: 4.98 m
+2025-11-17 21:58:54 - Obstacle avoidance triggered. Distance: 4.77 m
+2025-11-17 22:40:22 - Obstacle avoidance triggered. Distance: 4.78 m
+2025-11-18 11:09:32 - Obstacle avoidance triggered. Distance: 4.82 m
+2025-11-18 11:47:50 - Obstacle avoidance triggered. Distance: 4.88 m

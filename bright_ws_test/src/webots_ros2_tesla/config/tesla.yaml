@@ -1,0 +1,27 @@
+robot_description:
+  name: "vehicle"
+
+devices:
+  camera:
+    topic_name: "/vehicle/camera/image_color"
+    type: "sensor_msgs/Image"
+
+  lidar_on:
+    topic_name: "/vehicle/lidar_on"
+    type: "sensor_msgs/LaserScan"
+
+  lidar_sol:
+    topic_name: "/vehicle/lidar_sol"
+    type: "sensor_msgs/LaserScan"
+
+  lidar_sag:
+    topic_name: "/vehicle/lidar_sag"
+    type: "sensor_msgs/LaserScan"
+
+  imu:
+    topic_name: "/imu"
+    type: "sensor_msgs/Imu"
+
+  gps:
+    topic_name: "/vehicle/gps"
+    type: "sensor_msgs/NavSatFix"

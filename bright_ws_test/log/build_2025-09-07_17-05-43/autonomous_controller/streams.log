@@ -1,0 +1,25 @@
+[1.586s] Invoking command in '/home/pemra/ros2_ws/src/autonomous_controller': PYTHONPATH=/home/pemra/ros2_ws/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/ros2_ws/build/autonomous_controller/build install --record /home/pemra/ros2_ws/build/autonomous_controller/install.log --single-version-externally-managed install_data
+[2.016s] running egg_info
+[2.017s] writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+[2.018s] writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+[2.018s] writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+[2.018s] writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+[2.018s] writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+[2.021s] reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.022s] writing manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.022s] running build
+[2.022s] running build_py
+[2.023s] copying autonomous_controller/autonomous_controller.py -> /home/pemra/ros2_ws/build/autonomous_controller/build/lib/autonomous_controller
+[2.023s] running install
+[2.024s] running install_lib
+[2.025s] copying /home/pemra/ros2_ws/build/autonomous_controller/build/lib/autonomous_controller/autonomous_controller.py -> /home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller
+[2.026s] byte-compiling /home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller/autonomous_controller.py to autonomous_controller.cpython-310.pyc
+[2.029s] running install_data
+[2.029s] running install_egg_info
+[2.033s] removing '/home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[2.033s] Copying ../../build/autonomous_controller/autonomous_controller.egg-info to /home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info
+[2.035s] running install_scripts
+[2.065s] Installing autonomous_controller script to /home/pemra/ros2_ws/install/autonomous_controller/lib/autonomous_controller
+[2.065s] Installing neural_network script to /home/pemra/ros2_ws/install/autonomous_controller/lib/autonomous_controller
+[2.065s] writing list of installed files to '/home/pemra/ros2_ws/build/autonomous_controller/install.log'
+[2.122s] Invoked command in '/home/pemra/ros2_ws/src/autonomous_controller' returned '0': PYTHONPATH=/home/pemra/ros2_ws/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/ros2_ws/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/ros2_ws/build/autonomous_controller/build install --record /home/pemra/ros2_ws/build/autonomous_controller/install.log --single-version-externally-managed install_data

@@ -1,0 +1,15 @@
+running egg_info
+writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+creating /home/pemra/dark_depth_iat_copy3/install/autonomous_controller/share/autonomous_controller/params
+error: can't copy 'params/niqe_image_params.mat': doesn't exist or not a regular file

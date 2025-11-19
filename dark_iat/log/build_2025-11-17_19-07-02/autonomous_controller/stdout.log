@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+copying autonomous_controller/autonomous_controller.py -> /home/pemra/dark_iat_copy/build/autonomous_controller/build/lib/autonomous_controller
+running install
+running install_lib
+copying /home/pemra/dark_iat_copy/build/autonomous_controller/build/lib/autonomous_controller/autonomous_controller.py -> /home/pemra/dark_iat_copy/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller
+byte-compiling /home/pemra/dark_iat_copy/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller/autonomous_controller.py to autonomous_controller.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/pemra/dark_iat_copy/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/autonomous_controller/autonomous_controller.egg-info to /home/pemra/dark_iat_copy/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing autonomous_controller script to /home/pemra/dark_iat_copy/install/autonomous_controller/lib/autonomous_controller
+Installing neural_network script to /home/pemra/dark_iat_copy/install/autonomous_controller/lib/autonomous_controller
+writing list of installed files to '/home/pemra/dark_iat_copy/build/autonomous_controller/install.log'

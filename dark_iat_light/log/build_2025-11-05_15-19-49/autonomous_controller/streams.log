@@ -1,0 +1,25 @@
+[1.582s] Invoking command in '/home/pemra/dark_depth_iat_copy2/src/autonomous_controller': PYTHONPATH=/home/pemra/dark_depth_iat_copy2/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/build install --record /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/install.log --single-version-externally-managed install_data
+[2.019s] running egg_info
+[2.020s] writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+[2.020s] writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+[2.021s] writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+[2.021s] writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+[2.021s] writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+[2.024s] reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.026s] writing manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.026s] running build
+[2.026s] running build_py
+[2.027s] copying autonomous_controller/autonomous_controller.py -> /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/build/lib/autonomous_controller
+[2.027s] running install
+[2.027s] running install_lib
+[2.028s] copying /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/build/lib/autonomous_controller/autonomous_controller.py -> /home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller
+[2.029s] byte-compiling /home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller/autonomous_controller.py to autonomous_controller.cpython-310.pyc
+[2.035s] running install_data
+[2.035s] running install_egg_info
+[2.038s] removing '/home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info' (and everything under it)
+[2.039s] Copying ../../build/autonomous_controller/autonomous_controller.egg-info to /home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller-0.0.0-py3.10.egg-info
+[2.040s] running install_scripts
+[2.070s] Installing autonomous_controller script to /home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/autonomous_controller
+[2.070s] Installing neural_network script to /home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/autonomous_controller
+[2.070s] writing list of installed files to '/home/pemra/dark_depth_iat_copy2/build/autonomous_controller/install.log'
+[2.127s] Invoked command in '/home/pemra/dark_depth_iat_copy2/src/autonomous_controller' returned '0': PYTHONPATH=/home/pemra/dark_depth_iat_copy2/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat_copy2/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/build install --record /home/pemra/dark_depth_iat_copy2/build/autonomous_controller/install.log --single-version-externally-managed install_data

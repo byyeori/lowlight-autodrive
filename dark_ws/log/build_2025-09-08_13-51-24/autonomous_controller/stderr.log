@@ -1,0 +1,5 @@
+  File "/home/pemra/r_v0_ws/install/autonomous_controller/lib/python3.10/site-packages/autonomous_controller/autonomous_controller.py", line 175
+    self.lane_change_state = "NORMAL
+                             ^
+SyntaxError: unterminated string literal (detected at line 175)
+

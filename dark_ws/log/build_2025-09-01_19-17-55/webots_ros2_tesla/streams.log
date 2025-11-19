@@ -1,0 +1,49 @@
+[1.258s] Invoking command in '/home/pemra/ros2_ws/src/webots_ros2_tesla': PYTHONPATH=/home/pemra/ros2_ws/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/ros2_ws/build/webots_ros2_tesla/build install --record /home/pemra/ros2_ws/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data
+[1.595s] running egg_info
+[1.596s] creating ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info
+[1.596s] writing ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/PKG-INFO
+[1.596s] writing dependency_links to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/dependency_links.txt
+[1.596s] writing entry points to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/entry_points.txt
+[1.596s] writing requirements to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/requires.txt
+[1.597s] writing top-level names to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/top_level.txt
+[1.597s] writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[1.599s] reading manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[1.600s] writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[1.600s] running build
+[1.601s] running build_py
+[1.601s] creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build
+[1.601s] creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib
+[1.601s] creating /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[1.601s] copying webots_ros2_tesla/tesla_driver.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[1.601s] copying webots_ros2_tesla/__init__.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[1.602s] copying webots_ros2_tesla/lane_follower.py -> /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[1.602s] running install
+[1.602s] running install_lib
+[1.603s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[1.603s] copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/tesla_driver.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[1.603s] copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/__init__.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[1.603s] copying /home/pemra/ros2_ws/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/lane_follower.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[1.604s] byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/tesla_driver.py to tesla_driver.cpython-310.pyc
+[1.605s] byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/__init__.py to __init__.cpython-310.pyc
+[1.605s] byte-compiling /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/lane_follower.py to lane_follower.cpython-310.pyc
+[1.606s] running install_data
+[1.606s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index
+[1.606s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index
+[1.607s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+[1.607s] copying resource/webots_ros2_tesla -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+[1.607s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+[1.607s] copying launch/robot_launch.py -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+[1.607s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[1.607s] copying worlds/tesla_world.wbt -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[1.607s] copying worlds/.tesla_world.wbproj -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[1.608s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+[1.608s] copying resource/tesla_webots.urdf -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+[1.608s] copying package.xml -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla
+[1.608s] creating /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+[1.608s] copying config/car_ai.rviz -> /home/pemra/ros2_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+[1.608s] running install_egg_info
+[1.610s] Copying ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info to /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla-2023.1.0-py3.10.egg-info
+[1.613s] running install_scripts
+[1.644s] Installing lane_follower script to /home/pemra/ros2_ws/install/webots_ros2_tesla/lib/webots_ros2_tesla
+[1.645s] writing list of installed files to '/home/pemra/ros2_ws/build/webots_ros2_tesla/install.log'
+[1.675s] Invoked command in '/home/pemra/ros2_ws/src/webots_ros2_tesla' returned '0': PYTHONPATH=/home/pemra/ros2_ws/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/ros2_ws/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/ros2_ws/build/webots_ros2_tesla/build install --record /home/pemra/ros2_ws/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data

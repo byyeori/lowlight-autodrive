@@ -1,0 +1,17 @@
+[1.782s] Invoking command in '/home/pemra/dark_depth_iat_copy3/src/autonomous_controller': PYTHONPATH=/home/pemra/dark_depth_iat_copy3/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat_copy3/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/dark_depth_iat_copy3/build/autonomous_controller/build install --record /home/pemra/dark_depth_iat_copy3/build/autonomous_controller/install.log --single-version-externally-managed install_data
+[2.280s] running egg_info
+[2.281s] writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+[2.281s] writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+[2.281s] writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+[2.282s] writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+[2.282s] writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+[2.285s] reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.286s] writing manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.286s] running build
+[2.287s] running build_py
+[2.287s] running install
+[2.287s] running install_lib
+[2.289s] running install_data
+[2.290s] creating /home/pemra/dark_depth_iat_copy3/install/autonomous_controller/share/autonomous_controller/params
+[2.290s] error: can't copy 'params/niqe_image_params.mat': doesn't exist or not a regular file
+[2.344s] Invoked command in '/home/pemra/dark_depth_iat_copy3/src/autonomous_controller' returned '1': PYTHONPATH=/home/pemra/dark_depth_iat_copy3/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat_copy3/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/dark_depth_iat_copy3/build/autonomous_controller/build install --record /home/pemra/dark_depth_iat_copy3/build/autonomous_controller/install.log --single-version-externally-managed install_data

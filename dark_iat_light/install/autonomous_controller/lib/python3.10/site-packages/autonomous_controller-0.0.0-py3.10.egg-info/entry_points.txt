@@ -1,0 +1,4 @@
+[console_scripts]
+autonomous_controller = autonomous_controller.autonomous_controller:main
+neural_network = autonomous_controller.neural_network:main
+

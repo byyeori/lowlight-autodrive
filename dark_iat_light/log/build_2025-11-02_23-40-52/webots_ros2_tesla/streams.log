@@ -1,0 +1,49 @@
+[1.566s] Invoking command in '/home/pemra/dark_depth_iat/src/webots_ros2_tesla': PYTHONPATH=/home/pemra/dark_depth_iat/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build install --record /home/pemra/dark_depth_iat/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data
+[2.007s] running egg_info
+[2.008s] creating ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info
+[2.008s] writing ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/PKG-INFO
+[2.009s] writing dependency_links to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/dependency_links.txt
+[2.009s] writing entry points to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/entry_points.txt
+[2.009s] writing requirements to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/requires.txt
+[2.009s] writing top-level names to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/top_level.txt
+[2.009s] writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.012s] reading manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.014s] writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.014s] running build
+[2.014s] running build_py
+[2.014s] creating /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build
+[2.014s] creating /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib
+[2.015s] creating /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[2.015s] copying webots_ros2_tesla/tesla_driver.py -> /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[2.015s] copying webots_ros2_tesla/__init__.py -> /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[2.015s] copying webots_ros2_tesla/lane_follower.py -> /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla
+[2.015s] running install
+[2.016s] running install_lib
+[2.016s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[2.017s] copying /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/tesla_driver.py -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[2.017s] copying /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/__init__.py -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[2.017s] copying /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build/lib/webots_ros2_tesla/lane_follower.py -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla
+[2.017s] byte-compiling /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/tesla_driver.py to tesla_driver.cpython-310.pyc
+[2.017s] byte-compiling /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/__init__.py to __init__.cpython-310.pyc
+[2.018s] byte-compiling /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla/lane_follower.py to lane_follower.cpython-310.pyc
+[2.019s] running install_data
+[2.019s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/ament_index
+[2.019s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/ament_index/resource_index
+[2.019s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+[2.020s] copying resource/webots_ros2_tesla -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/ament_index/resource_index/packages
+[2.020s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+[2.020s] copying launch/robot_launch.py -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/launch
+[2.020s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[2.020s] copying worlds/tesla_world.wbt -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[2.021s] copying worlds/.tesla_world.wbproj -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[2.021s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+[2.021s] copying resource/tesla_webots.urdf -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/resource
+[2.021s] copying package.xml -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla
+[2.021s] creating /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+[2.022s] copying config/car_ai.rviz -> /home/pemra/dark_depth_iat/install/webots_ros2_tesla/share/webots_ros2_tesla/config
+[2.022s] running install_egg_info
+[2.026s] Copying ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info to /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla-2023.1.0-py3.10.egg-info
+[2.027s] running install_scripts
+[2.057s] Installing lane_follower script to /home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/webots_ros2_tesla
+[2.058s] writing list of installed files to '/home/pemra/dark_depth_iat/build/webots_ros2_tesla/install.log'
+[2.085s] Invoked command in '/home/pemra/dark_depth_iat/src/webots_ros2_tesla' returned '0': PYTHONPATH=/home/pemra/dark_depth_iat/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_depth_iat/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_depth_iat/build/webots_ros2_tesla/build install --record /home/pemra/dark_depth_iat/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data

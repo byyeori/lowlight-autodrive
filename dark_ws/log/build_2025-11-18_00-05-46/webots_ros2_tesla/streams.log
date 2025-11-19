@@ -1,0 +1,22 @@
+[1.759s] Invoking command in '/home/pemra/dark_ws/src/webots_ros2_tesla': PYTHONPATH=/home/pemra/dark_ws/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_ws/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_ws/build/webots_ros2_tesla/build install --record /home/pemra/dark_ws/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data
+[2.214s] running egg_info
+[2.215s] writing ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/PKG-INFO
+[2.215s] writing dependency_links to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/dependency_links.txt
+[2.215s] writing entry points to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/entry_points.txt
+[2.216s] writing requirements to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/requires.txt
+[2.216s] writing top-level names to ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/top_level.txt
+[2.218s] reading manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.219s] writing manifest file '../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info/SOURCES.txt'
+[2.220s] running build
+[2.220s] running build_py
+[2.220s] running install
+[2.220s] running install_lib
+[2.222s] running install_data
+[2.222s] copying worlds/tesla_world.wbt -> /home/pemra/dark_ws/install/webots_ros2_tesla/share/webots_ros2_tesla/worlds
+[2.223s] running install_egg_info
+[2.225s] removing '/home/pemra/dark_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla-2023.1.0-py3.10.egg-info' (and everything under it)
+[2.225s] Copying ../../build/webots_ros2_tesla/webots_ros2_tesla.egg-info to /home/pemra/dark_ws/install/webots_ros2_tesla/lib/python3.10/site-packages/webots_ros2_tesla-2023.1.0-py3.10.egg-info
+[2.227s] running install_scripts
+[2.255s] Installing lane_follower script to /home/pemra/dark_ws/install/webots_ros2_tesla/lib/webots_ros2_tesla
+[2.256s] writing list of installed files to '/home/pemra/dark_ws/build/webots_ros2_tesla/install.log'
+[2.286s] Invoked command in '/home/pemra/dark_ws/src/webots_ros2_tesla' returned '0': PYTHONPATH=/home/pemra/dark_ws/build/webots_ros2_tesla/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_ws/install/webots_ros2_tesla/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/webots_ros2_tesla build --build-base /home/pemra/dark_ws/build/webots_ros2_tesla/build install --record /home/pemra/dark_ws/build/webots_ros2_tesla/install.log --single-version-externally-managed install_data

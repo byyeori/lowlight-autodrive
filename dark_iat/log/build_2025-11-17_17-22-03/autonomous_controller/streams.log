@@ -1,0 +1,40 @@
+[1.684s] Invoking command in '/home/pemra/dark_iat/src/autonomous_controller': PYTHONPATH=/home/pemra/dark_iat/build/autonomous_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pemra/dark_iat/install/autonomous_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_controller build --build-base /home/pemra/dark_iat/build/autonomous_controller/build install --record /home/pemra/dark_iat/build/autonomous_controller/install.log --single-version-externally-managed install_data
+[1.986s] /home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.986s]   warnings.warn(msg)
+[2.211s] running egg_info
+[2.249s] writing ../../build/autonomous_controller/autonomous_controller.egg-info/PKG-INFO
+[2.249s] writing dependency_links to ../../build/autonomous_controller/autonomous_controller.egg-info/dependency_links.txt
+[2.250s] writing entry points to ../../build/autonomous_controller/autonomous_controller.egg-info/entry_points.txt
+[2.250s] writing requirements to ../../build/autonomous_controller/autonomous_controller.egg-info/requires.txt
+[2.250s] writing top-level names to ../../build/autonomous_controller/autonomous_controller.egg-info/top_level.txt
+[2.328s] reading manifest file '../../build/autonomous_controller/autonomous_controller.egg-info/SOURCES.txt'
+[2.329s] Traceback (most recent call last):
+[2.330s]   File "/home/pemra/dark_iat/src/autonomous_controller/setup.py", line 7, in <module>
+[2.330s]     setup(
+[2.330s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/__init__.py", line 115, in setup
+[2.330s]     return distutils.core.setup(**attrs)
+[2.330s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 186, in setup
+[2.330s]     return run_commands(dist)
+[2.331s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 202, in run_commands
+[2.331s]     dist.run_commands()
+[2.331s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1002, in run_commands
+[2.331s]     self.run_command(cmd)
+[2.331s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/dist.py", line 1102, in run_command
+[2.331s]     super().run_command(command)
+[2.331s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1021, in run_command
+[2.331s]     cmd_obj.run()
+[2.332s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 312, in run
+[2.332s]     self.find_sources()
+[2.332s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 320, in find_sources
+[2.332s]     mm.run()
+[2.332s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/egg_info.py", line 548, in run
+[2.332s]     self.prune_file_list()
+[2.333s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/command/sdist.py", line 162, in prune_file_list
+[2.335s]     super().prune_file_list()
+[2.335s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_distutils/command/sdist.py", line 386, in prune_file_list
+[2.335s]     base_dir = self.distribution.get_fullname()
+[2.335s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 275, in get_fullname
+[2.336s]     return _distribution_fullname(self.get_name(), self.get_version())
+[2.336s]   File "/home/pemra/.local/lib/python3.10/site-packages/setuptools/_core_metadata.py", line 293, in _distribution_fullname
+[2.336s]     canonicalize_version(version, strip_trailing_zero=False),
+[2.336s] TypeError: canonicalize_version() got an unexpected keyword argument 'strip_trailing_zero'
